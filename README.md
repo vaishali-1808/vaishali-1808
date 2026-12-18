@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./profile-banner.jpg" width="100%" alt="Vaishali's GitHub banner"/>
+</p>
 # Hey, I'm Vaishali!
 
 ## Computer Science Engineering Student | Aspiring Software Engineer | AI/ML Enthusiast
