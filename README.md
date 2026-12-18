@@ -1,24 +1,24 @@
 # Hey, I'm Vaishali!
 
-# Computer Science Engineering Student | Aspiring Software Engineer | AI/ML Enthusiast
+## Computer Science Engineering Student | Aspiring Software Engineer | AI/ML Enthusiast
 
 I'm a Computer Science undergraduate interested in software development, problem-solving and exploring Artificial Intelligence.
 
 I'm currently working on strengthening my fundamentals and turning what I learn into practical projects.
 
-##  Areas of Interest
+###  Areas of Interest
 - Data Structures & Algorithms
 - Software Development
 - Artificial Intelligence & Machine Learning
 - Full-Stack Web Development
 
-##  Currently Learning
+###  Currently Learning
 - C++ and Problem Solving
 - Python
 - Web Development
 - Machine Learning Fundamentals
 
-##  My Goals
+###  My Goals
 - Build meaningful projects.
 - Strengthen my problem-solving skills.
 - Explore AI/ML through practical implementation.
