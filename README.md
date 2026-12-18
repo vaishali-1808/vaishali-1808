@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Vaishali!
 
-<!--
-**vaishali-1808/vaishali-1808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Computer Science Engineering Student | Aspiring Software Engineer | AI/ML Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science undergraduate interested in software development, problem-solving and exploring Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently working on strengthening my fundamentals and turning what I learn into practical projects.
+
+##  Areas of Interest
+- Data Structures & Algorithms
+- Software Development
+- Artificial Intelligence & Machine Learning
+- Full-Stack Web Development
+
+##  Currently Learning
+- C++ and Problem Solving
+- Python
+- Web Development
+- Machine Learning Fundamentals
+
+##  My Goals
+- Build meaningful projects.
+- Strengthen my problem-solving skills.
+- Explore AI/ML through practical implementation.
+- Contribute to collaborative open-source projects.
+
+###  Let's Connect
+- LinkedIn:
+- GitHub: [@vaishali-1808](https://github.com/vaishali-1808)
+
+*Learning consistently, building progressively.*
